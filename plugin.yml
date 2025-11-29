@@ -1,0 +1,13 @@
+name: HunterEnchants
+version: 1.0
+main: com.hunter.enchants.Main
+api-version: 1.18
+authors: [MoriDaichi]
+description: Plugin de encantamentos customizados estilo Monster Hunter.
+
+commands:
+  mhenchant:
+    description: Comando principal para dar encantamentos.
+    usage: /mhenchant <encantamento> [nível]
+    permission: mhenchant.admin
+    permission-message: §cVocê não tem permissão.

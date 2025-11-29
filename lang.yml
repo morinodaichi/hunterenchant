@@ -1,0 +1,191 @@
+# ==========================================
+# ARQUIVO DE IDIOMA - HUNTER ENCHANTS
+# ==========================================
+
+# Idioma atual: 'pt-br' ou 'en'
+language: pt-br
+
+# ==========================================
+# PORTUGUÊS (BRASIL)
+# ==========================================
+pt-br:
+  prefix: "§7[§6Hunter§7] "
+  
+  # Comandos
+  command:
+    no-permission: "§cVocê não tem permissão para usar magias antigas."
+    only-players: "§cApenas jogadores podem usar este comando."
+    usage: "§eUso correto: §f/mhenchant <encantamento> [nível]"
+    invalid-level: "§cNível inválido. Use um número inteiro (ex: 1, 3, 5)."
+    not-found: "§cEncantamento '{id}' não encontrado."
+    no-item: "§cVocê precisa segurar um item na mão principal!"
+    success: "§aEncantamento aplicado: {enchant} {level}"
+    
+  # Itens e Crafting
+  items:
+    page-name: "Página de {enchant}"
+    page-lore:
+      - "§7Fragmento de conhecimento antigo."
+      - " "
+      - "§eReceita do Grimório:"
+      - "§f3x Páginas iguais"
+      - "§f1x Couro"
+    book-name: "Livro: {enchant} I"
+    book-lore:
+      - "§7{rarity}"
+      - " "
+      - "§eAplique este livro em um item"
+      - "§ena bancada de trabalho."
+      
+  # Mensagens de Efeito
+  effects:
+    homing: "§a[Mira Travada!]"
+    disarm: "§eVocê desarmou o inimigo!"
+    blast: "§c§lKABOOM!"
+    spawner: "§7Tipo: §e{type}"
+    
+  # Raridades
+  rarity:
+    common: "Comum"
+    uncommon: "Incomum"
+    rare: "Raro"
+    epic: "Épico"
+    legendary: "Lendário"
+
+  # Nomes dos Encantamentos (Display Name)
+  enchants:
+    blast: "Explosão"
+    venom: "Veneno"
+    paralysis: "Paralisia"
+    frostbite: "Congelamento"
+    thunderstrike: "Trovão"
+    backstab: "Apunhalada"
+    aerialace: "Ás Aéreo"
+    firststrike: "Primeiro Golpe"
+    executioner: "Carrasco"
+    giantslayer: "Caça-Gigantes"
+    vampirism: "Vampirismo"
+    whirlwind: "Redemoinho"
+    armorpierce: "Perfurador"
+    disarm: "Desarmar"
+    sharpnesskeeper: "Afiador"
+    multishot_mh: "Disparo Múltiplo"
+    sniper: "Atirador"
+    explosivearrow: "Flecha Explosiva"
+    homing: "Teleguiada"
+    sleeparrow: "Flecha Sonífera"
+    dragonpiercer: "Perfurador de Dragão"
+    teleportbolt: "Flecha do Ender"
+    lightningarrow: "Flecha de Raio"
+    flashbomb: "Bomba de Luz"
+    grapple: "Gancho"
+    geobreaker: "Quebra-Terra"
+    veinminer: "Minerador de Veios"
+    autosmelt: "Auto-Fundição"
+    telepathy: "Telepatia"
+    expboost: "Exp Boost"
+    lumberjack: "Lenhador"
+    replant: "Replantio"
+    harvester: "Colhedor"
+    spawnertouch: "Toque de Spawner"
+    tunnelbore: "Escavadeira"
+    felynelanding: "Pouso Felino"
+    cloudjump: "Pulo nas Nuvens"
+    obsidianskin: "Pele de Obsidiana"
+    speedster: "Velocista"
+    tank: "Tanque"
+    nightowl: "Coruja"
+    aquaticlung: "Pulmão Aquático"
+    glow: "Brilho"
+    autofeed: "Auto-Alimentação"
+    vitality: "Vitalidade"
+
+# ==========================================
+# ENGLISH (US)
+# ==========================================
+en:
+  prefix: "§7[§6Hunter§7] "
+  
+  command:
+    no-permission: "§cYou do not have permission to use ancient magic."
+    only-players: "§cOnly players can use this command."
+    usage: "§eUsage: §f/mhenchant <enchant> [level]"
+    invalid-level: "§cInvalid level. Use an integer (e.g., 1, 3, 5)."
+    not-found: "§cEnchantment '{id}' not found."
+    no-item: "§cYou must hold an item in your main hand!"
+    success: "§aEnchantment applied: {enchant} {level}"
+    
+  items:
+    page-name: "Page of {enchant}"
+    page-lore:
+      - "§7Fragment of ancient knowledge."
+      - " "
+      - "§eGrimoire Recipe:"
+      - "§f3x Identical Pages"
+      - "§f1x Leather"
+    book-name: "Book: {enchant} I"
+    book-lore:
+      - "§7{rarity}"
+      - " "
+      - "§eApply this book to an item"
+      - "§ein a crafting table."
+      
+  effects:
+    homing: "§a[Target Locked!]"
+    disarm: "§eYou disarmed the enemy!"
+    blast: "§c§lKABOOM!"
+    spawner: "§7Type: §e{type}"
+
+  rarity:
+    common: "Common"
+    uncommon: "Uncommon"
+    rare: "Rare"
+    epic: "Epic"
+    legendary: "Legendary"
+
+  enchants:
+    blast: "Blastbight"
+    venom: "Venom"
+    paralysis: "Paralysis"
+    frostbite: "Frostbite"
+    thunderstrike: "Thunderstrike"
+    backstab: "Backstab"
+    aerialace: "Aerial Ace"
+    firststrike: "First Strike"
+    executioner: "Executioner"
+    giantslayer: "Giant Slayer"
+    vampirism: "Vampirism"
+    whirlwind: "Whirlwind"
+    armorpierce: "Armor Pierce"
+    disarm: "Disarm"
+    sharpnesskeeper: "Sharpness Keeper"
+    multishot_mh: "Shotgun"
+    sniper: "Sniper"
+    explosivearrow: "Explosive Coating"
+    homing: "Aim Assist"
+    sleeparrow: "Sleep Coating"
+    dragonpiercer: "Dragon Piercer"
+    teleportbolt: "Ender Bolt"
+    lightningarrow: "Lightning Bolt"
+    flashbomb: "Flash Bomb"
+    grapple: "Grappling Hook"
+    geobreaker: "Geobreaker"
+    veinminer: "Vein Miner"
+    autosmelt: "Auto Smelt"
+    telepathy: "Telepathy"
+    expboost: "Experience Boost"
+    lumberjack: "Lumberjack"
+    replant: "Auto Replant"
+    harvester: "Harvester"
+    spawnertouch: "Spawner Touch"
+    tunnelbore: "Tunnel Bore"
+    felynelanding: "Felyne Landing"
+    cloudjump: "Cloud Jump"
+    obsidianskin: "Obsidian Skin"
+    speedster: "Speedster"
+    tank: "Tank"
+    nightowl: "Night Owl"
+    aquaticlung: "Aquatic Lung"
+    glow: "Glow"
+    autofeed: "Auto Feed"
+    vitality: "Vitality"
